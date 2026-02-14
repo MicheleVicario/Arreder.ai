@@ -1,0 +1,5 @@
+{
+  "name": "Arreder.ai",
+  "description": "A mobile-optimized AI interior design simulator leveraging Gemini for photorealistic architectural descriptions and styling advice.",
+  "requestFramePermissions": []
+}
